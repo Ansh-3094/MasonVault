@@ -1,0 +1,21 @@
+{
+  "name": "company-project",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "workspaces": [
+    "backend",
+    "web/public-website",
+    "web/shared-ui"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev --workspace @company/public-website",
+    "dev:api": "npm run dev --workspace @company/backend",
+    "build": "npm run build --workspace @company/public-website",
+    "start:api": "npm start --workspace @company/backend",
+    "test": "npm test --workspace @company/backend",
+    "test:integration": "npm run test:integration --workspace @company/backend"
+  }
+}
